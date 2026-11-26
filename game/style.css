@@ -1,0 +1,26 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #0b1526; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+}
+#frame { text-align: center; }
+#game {
+  display: block;
+  width: 1280px;
+  height: 720px;
+  max-width: 96vw;
+  max-height: 86vh;
+  border-radius: 10px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 255, 255, 0.08);
+  background: #16263f;
+}
+#hint {
+  color: #9fb4d0;
+  font-size: 13px;
+  letter-spacing: 0.4px;
+  margin: 10px 0 0;
+}
